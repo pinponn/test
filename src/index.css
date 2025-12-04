@@ -1,0 +1,8 @@
+/* src/index.css — Tailwind v4 style */
+@import "tailwindcss";
+
+/* Small optional resets / helpers */
+html, body, #root { height: 100%; }
+body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+/* your extra styles */
